@@ -687,7 +687,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-05T13:03:53.182Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.259Z"
+      "updatedAt": "2026-12-04T05:31:45.957Z"
     },
     "94dcea8720c7bc6f33c905ff": {
       "fingerprint": "94dcea8720c7bc6f33c905ff",
@@ -872,7 +872,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-05T13:06:12.830Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.287Z"
+      "updatedAt": "2026-12-04T05:31:45.973Z"
     },
     "db66b0387469a8eaf8beea54": {
       "fingerprint": "db66b0387469a8eaf8beea54",
@@ -1017,7 +1017,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-05T13:07:43.059Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.254Z"
+      "updatedAt": "2026-12-04T05:31:45.954Z"
     },
     "2097d8e5ce970665bf0eb0cc": {
       "fingerprint": "2097d8e5ce970665bf0eb0cc",
@@ -1036,7 +1036,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-05T13:07:43.062Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.244Z"
+      "updatedAt": "2026-12-04T05:31:45.947Z"
     },
     "4187eee32d0e7d57b505e344": {
       "fingerprint": "4187eee32d0e7d57b505e344",
@@ -1450,7 +1450,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-05T14:33:35.248Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.269Z"
+      "updatedAt": "2026-12-04T05:31:45.963Z"
     },
     "a81da1b5bfa1990e00fb9bb8": {
       "fingerprint": "a81da1b5bfa1990e00fb9bb8",
@@ -1469,7 +1469,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-05T14:40:59.196Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.320Z"
+      "updatedAt": "2026-12-04T05:31:45.992Z"
     },
     "1df7b0eea96bf2f3490e0684": {
       "fingerprint": "1df7b0eea96bf2f3490e0684",
@@ -1589,7 +1589,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-05T15:39:14.440Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.297Z"
+      "updatedAt": "2026-12-04T05:31:45.980Z"
     },
     "0f266fadc0c3126ccca0671b": {
       "fingerprint": "0f266fadc0c3126ccca0671b",
@@ -1930,11 +1930,11 @@
         "attributionRequired": true,
         "commercialUse": true,
         "derivativesAllowed": true,
-        "checkedAt": "2026-12-03T05:31:32.413Z"
+        "checkedAt": "2026-12-04T05:31:46.035Z"
       },
       "firstSeenAt": "2026-11-05T16:15:38.515Z",
       "lastOutcome": "eligible",
-      "updatedAt": "2026-12-03T05:31:33.939Z"
+      "updatedAt": "2026-12-04T05:31:47.557Z"
     },
     "2020f2381e9e97943fd204f5": {
       "fingerprint": "2020f2381e9e97943fd204f5",
@@ -1951,11 +1951,11 @@
         "attributionRequired": true,
         "commercialUse": true,
         "derivativesAllowed": true,
-        "checkedAt": "2026-12-03T05:31:32.413Z"
+        "checkedAt": "2026-12-04T05:31:46.035Z"
       },
       "firstSeenAt": "2026-11-05T16:15:38.518Z",
       "lastOutcome": "eligible",
-      "updatedAt": "2026-12-03T05:31:33.956Z"
+      "updatedAt": "2026-12-04T05:31:47.568Z"
     },
     "ba9283727529a5974e0629c3": {
       "fingerprint": "ba9283727529a5974e0629c3",
@@ -2035,7 +2035,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-05T16:21:55.229Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.353Z"
+      "updatedAt": "2026-12-04T05:31:46.007Z"
     },
     "71e006ba0338d869a70267e6": {
       "fingerprint": "71e006ba0338d869a70267e6",
@@ -2176,7 +2176,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-06T09:31:30.052Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.314Z"
+      "updatedAt": "2026-12-04T05:31:45.989Z"
     },
     "57f50ffd7272764b86c743c6": {
       "fingerprint": "57f50ffd7272764b86c743c6",
@@ -2186,7 +2186,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-06T09:31:30.060Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.264Z"
+      "updatedAt": "2026-12-04T05:31:45.960Z"
     },
     "9c0e72b32cfb4b62ac916c47": {
       "fingerprint": "9c0e72b32cfb4b62ac916c47",
@@ -2196,7 +2196,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-06T09:31:30.064Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.274Z"
+      "updatedAt": "2026-12-04T05:31:45.966Z"
     },
     "f6c96fb200d7d12479993ba3": {
       "fingerprint": "f6c96fb200d7d12479993ba3",
@@ -2206,7 +2206,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-06T09:31:30.066Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.279Z"
+      "updatedAt": "2026-12-04T05:31:45.969Z"
     },
     "0a6156782ccc98050e4cf712": {
       "fingerprint": "0a6156782ccc98050e4cf712",
@@ -2247,7 +2247,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-06T09:42:06.429Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.302Z"
+      "updatedAt": "2026-12-04T05:31:45.983Z"
     },
     "d5b13caf3529aad3f65aa0dd": {
       "fingerprint": "d5b13caf3529aad3f65aa0dd",
@@ -2287,7 +2287,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-06T09:42:06.444Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.361Z"
+      "updatedAt": "2026-12-04T05:31:46.010Z"
     },
     "46b941aec7a6e1e35897fcab": {
       "fingerprint": "46b941aec7a6e1e35897fcab",
@@ -2304,11 +2304,11 @@
         "attributionRequired": true,
         "commercialUse": true,
         "derivativesAllowed": true,
-        "checkedAt": "2026-12-03T05:31:16.766Z"
+        "checkedAt": "2026-12-04T05:31:34.070Z"
       },
       "firstSeenAt": "2026-11-06T09:45:43.488Z",
       "lastOutcome": "awaiting_plan",
-      "updatedAt": "2026-12-03T05:31:32.216Z"
+      "updatedAt": "2026-12-04T05:31:45.930Z"
     },
     "59d49837a108813cf372f460": {
       "fingerprint": "59d49837a108813cf372f460",
@@ -2325,11 +2325,11 @@
         "attributionRequired": true,
         "commercialUse": true,
         "derivativesAllowed": true,
-        "checkedAt": "2026-12-03T05:31:16.766Z"
+        "checkedAt": "2026-12-04T05:31:34.070Z"
       },
       "firstSeenAt": "2026-11-06T09:45:43.490Z",
       "lastOutcome": "awaiting_plan",
-      "updatedAt": "2026-12-03T05:31:32.222Z"
+      "updatedAt": "2026-12-04T05:31:45.934Z"
     },
     "ca876affa69ccb4fbf189dd9": {
       "fingerprint": "ca876affa69ccb4fbf189dd9",
@@ -2346,11 +2346,11 @@
         "attributionRequired": false,
         "commercialUse": true,
         "derivativesAllowed": true,
-        "checkedAt": "2026-12-03T05:31:16.766Z"
+        "checkedAt": "2026-12-04T05:31:34.070Z"
       },
       "firstSeenAt": "2026-11-06T09:45:43.493Z",
       "lastOutcome": "awaiting_plan",
-      "updatedAt": "2026-12-03T05:31:32.227Z"
+      "updatedAt": "2026-12-04T05:31:45.937Z"
     },
     "5225f66fbfe0b37ed78aca55": {
       "fingerprint": "5225f66fbfe0b37ed78aca55",
@@ -2367,11 +2367,11 @@
         "attributionRequired": false,
         "commercialUse": true,
         "derivativesAllowed": true,
-        "checkedAt": "2026-12-03T05:31:16.766Z"
+        "checkedAt": "2026-12-04T05:31:34.070Z"
       },
       "firstSeenAt": "2026-11-06T09:45:43.496Z",
       "lastOutcome": "awaiting_plan",
-      "updatedAt": "2026-12-03T05:31:32.233Z"
+      "updatedAt": "2026-12-04T05:31:45.941Z"
     },
     "2205bb43190e878dd6101f3b": {
       "fingerprint": "2205bb43190e878dd6101f3b",
@@ -2411,7 +2411,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-06T09:45:43.519Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.367Z"
+      "updatedAt": "2026-12-04T05:31:46.013Z"
     },
     "cc5498837ba2c4c5744684a5": {
       "fingerprint": "cc5498837ba2c4c5744684a5",
@@ -2791,7 +2791,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-06T09:50:14.305Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.238Z"
+      "updatedAt": "2026-12-04T05:31:45.944Z"
     },
     "7bfd877eb8de9bf459301ec8": {
       "fingerprint": "7bfd877eb8de9bf459301ec8",
@@ -2841,7 +2841,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-06T09:50:14.337Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.249Z"
+      "updatedAt": "2026-12-04T05:31:45.950Z"
     },
     "6c039c68cadf6ee8837c136a": {
       "fingerprint": "6c039c68cadf6ee8837c136a",
@@ -2911,7 +2911,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-07T23:01:42.680Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.292Z"
+      "updatedAt": "2026-12-04T05:31:45.977Z"
     },
     "5a3eba8b7ce9e8aa3c02d6ff": {
       "fingerprint": "5a3eba8b7ce9e8aa3c02d6ff",
@@ -2921,7 +2921,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-07T23:01:42.689Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.307Z"
+      "updatedAt": "2026-12-04T05:31:45.986Z"
     },
     "a771b4fa44f3ed6ef3a51857": {
       "fingerprint": "a771b4fa44f3ed6ef3a51857",
@@ -2931,7 +2931,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-07T23:01:42.705Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.372Z"
+      "updatedAt": "2026-12-04T05:31:46.016Z"
     },
     "6ed4388a9846c881e0c8befe": {
       "fingerprint": "6ed4388a9846c881e0c8befe",
@@ -2941,7 +2941,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-07T23:01:42.708Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.377Z"
+      "updatedAt": "2026-12-04T05:31:46.018Z"
     },
     "6d0f48a7edf59c252976840a": {
       "fingerprint": "6d0f48a7edf59c252976840a",
@@ -3190,11 +3190,11 @@
         "attributionRequired": false,
         "commercialUse": true,
         "derivativesAllowed": true,
-        "checkedAt": "2026-12-03T05:31:32.413Z"
+        "checkedAt": "2026-12-04T05:31:46.035Z"
       },
       "firstSeenAt": "2026-11-10T05:31:35.431Z",
       "lastOutcome": "awaiting_plan",
-      "updatedAt": "2026-12-03T05:31:33.924Z"
+      "updatedAt": "2026-12-04T05:31:47.547Z"
     },
     "f64697a040a2540dba41f7fd": {
       "fingerprint": "f64697a040a2540dba41f7fd",
@@ -3211,11 +3211,11 @@
         "attributionRequired": true,
         "commercialUse": true,
         "derivativesAllowed": true,
-        "checkedAt": "2026-12-03T05:31:32.413Z"
+        "checkedAt": "2026-12-04T05:31:46.035Z"
       },
       "firstSeenAt": "2026-11-10T05:31:35.435Z",
       "lastOutcome": "awaiting_plan",
-      "updatedAt": "2026-12-03T05:31:33.929Z"
+      "updatedAt": "2026-12-04T05:31:47.551Z"
     },
     "0368fc96ec362ac89590064b": {
       "fingerprint": "0368fc96ec362ac89590064b",
@@ -3232,11 +3232,11 @@
         "attributionRequired": false,
         "commercialUse": true,
         "derivativesAllowed": true,
-        "checkedAt": "2026-12-03T05:31:32.413Z"
+        "checkedAt": "2026-12-04T05:31:46.035Z"
       },
       "firstSeenAt": "2026-11-10T05:31:35.438Z",
       "lastOutcome": "awaiting_plan",
-      "updatedAt": "2026-12-03T05:31:33.934Z"
+      "updatedAt": "2026-12-04T05:31:47.554Z"
     },
     "9a1995d65e35d3c96d024389": {
       "fingerprint": "9a1995d65e35d3c96d024389",
@@ -3253,11 +3253,11 @@
         "attributionRequired": true,
         "commercialUse": true,
         "derivativesAllowed": true,
-        "checkedAt": "2026-12-03T05:31:32.413Z"
+        "checkedAt": "2026-12-04T05:31:46.035Z"
       },
       "firstSeenAt": "2026-11-10T05:31:35.446Z",
       "lastOutcome": "awaiting_plan",
-      "updatedAt": "2026-12-03T05:31:33.944Z"
+      "updatedAt": "2026-12-04T05:31:47.560Z"
     },
     "26b1cc2411bfd110914dd222": {
       "fingerprint": "26b1cc2411bfd110914dd222",
@@ -3274,11 +3274,11 @@
         "attributionRequired": false,
         "commercialUse": true,
         "derivativesAllowed": true,
-        "checkedAt": "2026-12-03T05:31:32.413Z"
+        "checkedAt": "2026-12-04T05:31:46.035Z"
       },
       "firstSeenAt": "2026-11-10T05:31:35.449Z",
       "lastOutcome": "awaiting_plan",
-      "updatedAt": "2026-12-03T05:31:33.951Z"
+      "updatedAt": "2026-12-04T05:31:47.565Z"
     },
     "e02655e69001de16253aa2bd": {
       "fingerprint": "e02655e69001de16253aa2bd",
@@ -3295,11 +3295,11 @@
         "attributionRequired": false,
         "commercialUse": true,
         "derivativesAllowed": true,
-        "checkedAt": "2026-12-03T05:31:33.980Z"
+        "checkedAt": "2026-12-04T05:31:47.584Z"
       },
       "firstSeenAt": "2026-11-10T05:31:36.310Z",
       "lastOutcome": "awaiting_plan",
-      "updatedAt": "2026-12-03T05:31:34.417Z"
+      "updatedAt": "2026-12-04T05:31:48.231Z"
     },
     "d5089b39f16e0446d241e6c5": {
       "fingerprint": "d5089b39f16e0446d241e6c5",
@@ -3316,11 +3316,11 @@
         "attributionRequired": true,
         "commercialUse": true,
         "derivativesAllowed": true,
-        "checkedAt": "2026-12-03T05:31:33.980Z"
+        "checkedAt": "2026-12-04T05:31:47.584Z"
       },
       "firstSeenAt": "2026-11-10T05:31:36.314Z",
       "lastOutcome": "awaiting_plan",
-      "updatedAt": "2026-12-03T05:31:34.422Z"
+      "updatedAt": "2026-12-04T05:31:48.235Z"
     },
     "284180ebe29dfefd0603a2f9": {
       "fingerprint": "284180ebe29dfefd0603a2f9",
@@ -3337,11 +3337,11 @@
         "attributionRequired": false,
         "commercialUse": true,
         "derivativesAllowed": true,
-        "checkedAt": "2026-12-03T05:31:33.980Z"
+        "checkedAt": "2026-12-04T05:31:47.584Z"
       },
       "firstSeenAt": "2026-11-10T05:31:36.317Z",
       "lastOutcome": "awaiting_plan",
-      "updatedAt": "2026-12-03T05:31:34.427Z"
+      "updatedAt": "2026-12-04T05:31:48.238Z"
     },
     "c9ee259be4f9ee2e689d08a3": {
       "fingerprint": "c9ee259be4f9ee2e689d08a3",
@@ -3351,7 +3351,7 @@
       "rightsVerification": null,
       "firstSeenAt": "2026-11-11T05:31:23.458Z",
       "lastOutcome": "rejected",
-      "updatedAt": "2026-12-03T05:31:32.327Z"
+      "updatedAt": "2026-12-04T05:31:45.995Z"
     },
     "764d6641b29b78ea1788b305": {
       "fingerprint": "764d6641b29b78ea1788b305",
@@ -3482,6 +3482,36 @@
       "firstSeenAt": "2026-12-03T05:31:32.333Z",
       "lastOutcome": "rejected",
       "updatedAt": "2026-12-03T05:31:32.333Z"
+    },
+    "0646539e76fb92241a614fa5": {
+      "fingerprint": "0646539e76fb92241a614fa5",
+      "sourceUrl": "https://www.youtube.com/watch?v=JzYbuBJv7VY",
+      "title": "Você teria CORAGEM de ir num treco desse? 😰",
+      "creator": "Aleezin",
+      "rightsVerification": null,
+      "firstSeenAt": "2026-12-04T05:31:45.997Z",
+      "lastOutcome": "rejected",
+      "updatedAt": "2026-12-04T05:31:45.997Z"
+    },
+    "d5b55ede2cb80569f5a35a49": {
+      "fingerprint": "d5b55ede2cb80569f5a35a49",
+      "sourceUrl": "https://www.youtube.com/watch?v=mjx_TjVonX0",
+      "title": "I found Sheru Bhai million dollar card in crax",
+      "creator": "FunDose",
+      "rightsVerification": null,
+      "firstSeenAt": "2026-12-04T05:31:46.000Z",
+      "lastOutcome": "rejected",
+      "updatedAt": "2026-12-04T05:31:46.000Z"
+    },
+    "504fff83a7f09d377ab4f2d8": {
+      "fingerprint": "504fff83a7f09d377ab4f2d8",
+      "sourceUrl": "https://www.youtube.com/watch?v=Cz6Q3WY5NMA",
+      "title": "Mãe inventa ultrassom falso para convencer filho a comer feijão e reação viraliza! 🥰🤣",
+      "creator": "DOM MEDIA",
+      "rightsVerification": null,
+      "firstSeenAt": "2026-12-04T05:31:46.003Z",
+      "lastOutcome": "rejected",
+      "updatedAt": "2026-12-04T05:31:46.003Z"
     }
   }
 }
